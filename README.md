@@ -2,7 +2,7 @@
 
 Play **MechAssault (MA1)** and **MechAssault 2: Lone Wolf (MA2)** on Windows with xemu. Start with one game in Solo, then add XLink Kai whenever you're ready to play with others.
 
-**[Download the latest Windows x64 launcher](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [First game](#play-your-first-game) · [Online play](#play-online-with-xlink-kai) · [Help and feature requests](#help-and-feature-requests)
+**[Download the latest Windows x64 launcher](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [Already playing?](#already-using-xemu) · [First game](#play-your-first-game) · [Online play](#play-online-with-xlink-kai) · [Help and feature requests](#help-and-feature-requests)
 
 On the release page, expand **Assets** and choose the file ending in **-Windows.zip**. That's the only download you need from this page. The launcher reads the update notice automatically. GitHub’s source archives contain release documentation.
 
@@ -11,7 +11,7 @@ On the release page, expand **Assets** and choose the file ending in **-Windows.
 | Open | What you'll find |
 | --- | --- |
 | **Games** | Launch either game. Violet means **Play Solo**. Green means **Play with Kai** and requests the selected game's arena. A checkmark shows which mode you picked. |
-| **Setup** | Scan your own files, install xemu or reuse an existing setup, create a desktop shortcut and check for launcher updates. |
+| **Setup** | Find xemu, both games and XLink Kai on your PC, review the matches or start a new setup, create a desktop shortcut and check for launcher updates. |
 | **Mod updates** | Compare installed versions with the latest releases, read changes, build a separate copy and switch back to a backed-up mod. |
 | **Field Manual** | Compare mechs and builds, check map lineups, and explore spawn points, pickups and objectives by mode. The manual works offline. |
 | **Match Generator** | Inside the Field Manual, plan a map rotation, split players into teams and suggest starting positions. The plan doesn't change your game. |
@@ -46,7 +46,14 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 ### Already using xemu?
 
-If your game cards say **Ready to play**, select **Solo** and launch a game. Otherwise open **Setup → Locate xemu**, select your existing `xemu.exe`, then **Recheck**. Under **Game images**, choose each image or use **Set up folders → Choose existing**. Review the matches and select **Use files**. Keep your current drive and settings.
+You can keep your existing installation and Xbox drive. If you’re updating an older launcher, choose **Setup → Updates → Check now** and install 0.3.23 or later.
+
+1. **Find your files.** On a fresh setup, open **MACLauncher.exe** and let it search. If you've already used MAC Launcher, choose **Setup → Game images → Find existing setup**.
+2. **Check the matches.** Review the paths for xemu, MA1, MA2 and XLink Kai. If you have multiple copies, select **Choose** beside an item to switch copies. Check the mod version for each game. One game is enough to start.
+3. **Save your choices.** Select **Use my existing setup**. If something essential is missing, select **Use matches and continue** and follow the remaining steps. **Set up manually** skips the suggestions. The search leaves your game files, xemu settings and saves in place.
+4. **Play.** Close any running xemu window first. On **Games**, choose **Solo** or **XLink Kai**. For online play, sign in through Kai and check the [online steps](#play-online-with-xlink-kai) if needed.
+
+**Missing a match?** The search checks running apps, desktop shortcuts, xemu's last disc and common local folders such as `Games`, `Emulators` and `Xbox` on other drives. It skips network locations and cloud-only files. For a custom installation, use **Setup → Locate xemu** or **Locate Kai**. Under **Game images**, choose each game directly or select **Set up folders → Choose existing**, review the matches and select **Use files**.
 
 ## Play your first game
 
@@ -68,7 +75,7 @@ Solo works without Kai, Npcap or a Discord account. For online play, first confi
 4. Match the host's game and mod version. Choose **Launch with Kai** in the guide or **Play with Kai** on the game card. Check the path to Kai if prompted.
 5. In Kai, open **Game Arenas → Xbox → Third Person Shooter** and check the room below. In the game, open **Multiplayer → System Link** and select your profile. For MA2, choose **Join Game**. Select a host from the list.
 
-| Game | Game Night build in 0.3.22 | Kai arena |
+| Game | Game Night build in 0.3.23 | Kai arena |
 | --- | --- | --- |
 | MechAssault | Rebalance 1.3.1 | MechAssault → Rebalance Mod |
 | MechAssault 2: Lone Wolf | Base Mod 0.2 | MechAssault 2 - Lone Wolf |
