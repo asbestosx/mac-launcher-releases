@@ -1,10 +1,28 @@
-# MechAssault Community Launcher
+# ![MechAssault Community Launcher](screenshots/banner.png)
 
-Play **MechAssault (MA1)** and **MechAssault 2: Lone Wolf (MA2)** on Windows with xemu. Start with one game in Solo, then add XLink Kai whenever you're ready to play with others.
+**[Download for Windows x64](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [Install](#install-the-launcher) · [Already playing?](#already-using-xemu) · [Play online](#play-online-with-xlink-kai) · [Help and feedback](#help-and-feature-requests)
 
-**[Download the latest Windows x64 launcher](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [Already playing?](#already-using-xemu) · [First game](#play-your-first-game) · [Online play](#play-online-with-xlink-kai) · [Help and feature requests](#help-and-feature-requests)
+Play **MechAssault** and **MechAssault 2: Lone Wolf** on Windows with xemu. Launch either game in Solo or join friends on XLink Kai.
 
-On the release page, expand **Assets** and choose the file ending in **-Windows.zip**. That's the only download you need from this page. The launcher reads the update notice automatically. GitHub’s source archives contain release documentation.
+Under **Assets**, download the file ending in **-Windows.zip**. Extract the entire ZIP and open **MACLauncher.exe**.
+
+## Screenshots
+
+**Games** shows both games, installed mods and your launch mode. Green means XLink Kai. Violet means Solo.
+
+[![MA1 and MA2 are ready to play with XLink Kai selected. Switch to Solo in the upper right.](screenshots/games.png)](screenshots/games.png)
+
+Select a screenshot to enlarge it. These examples use sample player names and activity in version 0.3.23.
+
+| Mech Wheel | Community |
+| --- | --- |
+| [![A sample spin lands on Prometheus and shows its class, loadout and equipment.](screenshots/mech-wheel.png)](screenshots/mech-wheel.png) | [![Sample Game Night broadcast and Discord voice rooms, with a shortcut to join each room.](screenshots/community.png)](screenshots/community.png) |
+
+| Field Manual · Mad Cat | Team Spawns · Snowbound |
+| --- | --- |
+| [![The Mad Cat in MA1 Rebalance 1.3.1, with its mass, top speed, heat capacity, cooling rate and loadout.](screenshots/mad-cat.png)](screenshots/mad-cat.png) | [![Blue and Green start as close as 194 map units on Snowbound. Red and Blue have 1,215 units between their nearest starts.](screenshots/snowbound.png)](screenshots/snowbound.png) |
+
+**Hosting a 4v4?** On Snowbound in Team Destruction, Blue and Green can start just **194 map units** apart. With Red and Blue, the nearest starts are **1,215** units apart. Check the map before you pick colors.
 
 ## What you can do
 
@@ -19,7 +37,7 @@ On the release page, expand **Assets** and choose the file ending in **-Windows.
 | **Mech Wheel** | Link Discord if you'd like to roll a random MA1 mech. Rolls post publicly in **#mechassault-1**. |
 | **Diagnostics** | Check game files, controller and network status, review the last arena request or search for a symptom. |
 
-**Hosting a match?** In **Field Manual → MA1 Maps → Team Spawns**, pick a map and compare two team colors before assigning teams. In **MA2 Maps → Tactical Map**, turn on Red and Blue starts. The closest pair of starts helps you spot a crowded opening. Distance alone can't tell you whether terrain blocks the view.
+In **Field Manual → MA1 Maps → Team Spawns**, pick a map and compare two team colors before assigning teams. In **MA2 Maps → Tactical Map**, turn on Red and Blue starts. The closest pair of starts helps you spot a crowded opening. Distance alone can't tell you whether terrain blocks the view.
 
 The interactive maps use [Microsoft Edge WebView2](https://developer.microsoft.com/microsoft-edge/webview2/). If it’s unavailable, the classic manual opens instead.
 
