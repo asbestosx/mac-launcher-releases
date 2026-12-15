@@ -4,7 +4,7 @@ Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your com
 
 | Platform | Download | Player guide |
 | --- | --- | --- |
-| **Windows x64** | **[Download for Windows · 0.4.7 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **Windows x64** | **[Download for Windows · 0.5.0 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
 ## macOS beta
@@ -22,19 +22,30 @@ If **About This Mac** shows an Apple M-series chip, start with the **[Mac player
 
 ## Windows x64
 
-**[Download 0.4.7 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip)** · [What’s new](https://github.com/asbestosx/mac-launcher-releases/releases/latest) · [Help and feedback](#help-and-feature-requests)
+**[Download 0.5.0 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip)** · [What’s new](https://github.com/asbestosx/mac-launcher-releases/releases/latest) · [Help and feedback](#help-and-feature-requests)
 
 - **First time?** [Check which files you need](#before-you-start), [install the launcher](#install-the-launcher) and [try a game in Solo](#play-your-first-game). You can add [online play](#play-online-with-xlink-kai) later.
 - **Already use xemu?** [Find your existing setup](#already-using-xemu) to keep your games, settings and saves in place.
 - **Already use MAC Launcher?** Close xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
+- **Got a code from Discord?** Open **Mech Wheel**. [See where to paste your code](#connect-discord-for-mech-wheel).
 
 ## Screenshots
 
-Here’s MAC Launcher 0.4.7 on Windows. Select any picture to enlarge it. Player names, folders and activity are examples.
+Here’s MAC Launcher 0.5.0 on Windows. Select any picture to enlarge it. Player names, folders and activity are examples.
 
 On **Games**, choose **Solo** (violet) or **XLink Kai** (green) in the upper right. The checkmark shows which mode you picked. The **XLink Kai** tile at the bottom shows whether you’re signed in.
 
 [![Both games are ready with XLink Kai selected. Each game has a Play with Kai button and a Check my setup link.](screenshots/games.png)](screenshots/games.png)
+
+### New in 0.5.0
+
+| [Connect Discord for Mech Wheel](#connect-discord-for-mech-wheel) | [Join Game Night](#game-night) |
+| --- | --- |
+| [![Mech Wheel with the one-time Discord code box, Paste code and Connect Discord.](screenshots/link-discord.png)](screenshots/link-discord.png) | [![Game Night in progress with buttons to play Lone Wolf, join voice and open Community.](screenshots/game-night.png)](screenshots/game-night.png) |
+
+| [Pick your reminders](#game-night) | [Find a fix or ask for help](#help-and-feature-requests) |
+| --- | --- |
+| [![Optional reminders for Game Night, streams and updates.](screenshots/notifications.png)](screenshots/notifications.png) | [![Get help offers shortcuts for game, controller and online issues.](screenshots/help.png)](screenshots/help.png) |
 
 ### Getting started
 
@@ -73,12 +84,13 @@ On **Games**, choose **Solo** (violet) or **XLink Kai** (green) in the upper rig
 | Open | What you'll find |
 | --- | --- |
 | **Games** | Launch either game. Violet means **Play Solo**. Green means **Play with Kai** and requests the selected game's arena. A checkmark shows which mode you picked. |
-| **Setup** | Find xemu, both games and XLink Kai on your PC, review the matches or start a new setup, create a desktop shortcut and check for launcher updates. |
+| **[Game Night](#game-night)** | On Games, see the next event in your time zone and launch the featured game when the event starts. |
+| **[Setup](screenshots/setup.png)** | Find your games, xemu and Kai, create a shortcut, check for updates or turn on reminders, backups and Start with Windows. |
 | **Mod updates** | Compare installed versions with the latest releases, read changes, build a separate copy and switch back to a backed-up mod. |
 | **Field Manual** | Compare mechs and builds, check map lineups, and explore spawn points, pickups and objectives by mode. The manual works offline. |
 | **Match Generator** | Inside the Field Manual, plan a map rotation, split players into teams and suggest starting positions. The plan doesn't change your game. |
 | **Community** | Find players, check Discord voice activity, see upcoming Game Nights and watch community videos. |
-| **Mech Wheel** | Link Discord if you'd like to roll a random MA1 mech. Rolls post publicly in **#mechassault-1**. |
+| **Mech Wheel** | [Connect Discord](#connect-discord-for-mech-wheel) to roll a random MA1 mech. Each roll posts publicly in **#mechassault-1**. |
 | **Diagnostics** | Check game files, controller and network status, review the last arena request or search for a symptom. |
 
 In **Field Manual → MA1 Maps → Team Spawns**, pick a map and compare two team colors before assigning teams. In **MA2 Maps → Tactical Map**, turn on Red and Blue starts. The closest pair of starts helps you spot a crowded opening. Distance alone can't tell you whether terrain blocks the view.
@@ -103,10 +115,12 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 ## Install the launcher
 
-1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip). Close any older copy, including its icon by the clock.
+1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip). Close any older copy, including its icon by the clock.
 2. Right-click the ZIP and select **Extract All**. Use a writable local folder outside OneDrive, such as `C:\Games\MACLauncher`. Keep all extracted files together.
 3. Open the extracted folder and double-click **MACLauncher.exe**. Keep Windows protections on. This build has no Windows publisher signature. The launcher verifies its own signed update notices and ZIP checksums.
 4. Once it opens, **Setup → Create shortcut** adds a desktop shortcut. Leave the launcher folder where it is.
+
+**Want the launcher to start with your PC?** In [Setup](screenshots/setup.png), turn on **Start with Windows**. When you sign in, click the gold M by the clock to open the launcher. This leaves xemu and Kai closed. To keep the launcher available when you click X, turn on **Close to system tray**.
 
 ### Already using xemu?
 
@@ -147,13 +161,39 @@ Solo works without Kai, Npcap or a Discord account. For online play, first confi
 | MechAssault | Rebalance 1.3.1 | MechAssault → Rebalance Mod |
 | MechAssault 2: Lone Wolf | Base Mod 0.2 | MechAssault 2 - Lone Wolf |
 
-**Switching games?** Close xemu, leave Kai open and press **Play with Kai** on the other game. If the old room stays open, use **Arena guide → Open arena** on the correct card.
+**Switching games?** Close xemu, leave Kai open and choose **Play with Kai** for the other game. If the room doesn't change, choose **Check my setup → Arena guide → Open arena** for that game.
+
+**Is Kai blank or still showing the old room?** Save any unsent chat and press **Ctrl+R** once in the Kai tab. If the path at the top only says **Arena**, open **Game Arenas → Xbox → Third Person Shooter**, then choose the room in the table. [See the Lone Wolf arena guide](screenshots/arena-ma2.png).
+
+## Game Night
+
+The **Games** screen shows a countdown and times in **your time zone**. When the banner says **Game Night now**, choose **Play with Kai** for that game, **Join voice** to talk to other players or watch the stream if one is live. The banner follows the schedule. A host still needs to open a lobby.
+
+| Day | Game | Eastern time |
+| --- | --- | --- |
+| Wednesday | Midweek Mayhem · MA2 | 7 PM to 9 PM |
+| Friday | MA2 · Lone Wolf | 9 PM to 1 AM Saturday |
+| Saturday | MA1 · Rebalance | 9 PM to 1 AM Sunday |
+
+**Want a heads-up?** Choose **Setup → [Notifications](screenshots/notifications.png)**, pick **15 minutes before Game Night** or **When Game Night starts**, then **Save choices**. You can also choose alerts for livestreams and updates. Reminders start off and need the launcher open or running by the clock.
+
+## Connect Discord for Mech Wheel
+
+Already have a code? [Open Mech Wheel and look on the right](screenshots/link-discord.png). Skip to step 3.
+
+1. Open **Mech Wheel → Open Discord**. In the [MechAssault Community server](https://discord.gg/tEsCbNUvwp), type `/launcher` and send the command.
+2. Copy just the code from the private reply. Keep it to yourself. If three minutes have passed, run `/launcher` again and use the newest code.
+3. Back in **Mech Wheel**, choose **Paste code** or type it into **Your one-time Discord code**, then choose **Connect Discord**. Linking this PC replaces your previous PC.
+4. Check your Discord name. Linking alone posts nothing. Each **Spin the Wheel** or **Spin Again** shares a roll publicly in **#mechassault-1**. If a roll isn't confirmed, check the channel and use **Retry same roll**.
+
+You can play both games without linking Discord. To switch accounts, choose **Unlink Discord**.
 
 ## Updates and backups
 
 - **Launcher updates** are checked at startup by default. Choose **Update & restart** after closing xemu, or **Remind me later** to wait 24 hours. The gold **Update launcher** button stays on Games. Use **Setup → Updates → Check now** anytime. An existing folder override can be changed with **Use GitHub**. No GitHub account is needed.
 - **Mod updates** have a separate toggle under **Games → Mod updates**. Select MA1 or MA2 to read release notes. A gold button on a game card identifies an available update. Check with your host before changing builds.
 - **To update a mod**, close xemu and choose **Update mod**. Select the unmodified game if asked, then a new filename. Allow room for the download, backup and new copy. The launcher verifies a copy of the selected mod in **MAC Backups** beside the new image. To return to it, choose **Mod updates → Use backup**.
+- **Save backups** are optional. In **Setup → Backups**, turn on **Back up after playing**. Start your game from the launcher and leave the launcher running until xemu closes and the backup finishes. It keeps the last three automatic copies of your Xbox drive on this PC. Allow space for four copies while the newest one is checked.
 - You can turn off either automatic check separately. You approve each installation. Keep a separate backup of your saves.
 
 ## Quick fixes
@@ -171,6 +211,8 @@ Solo works without Kai, Npcap or a Discord account. For online play, first confi
 | An update can't replace linked files | Close the launcher. Extract a fresh copy outside synced folders and create a new shortcut. Leave your game and save folders in place. |
 
 ## Help and feature requests
+
+Select **[Get help](screenshots/help.png)** at the bottom of the launcher. Choose the problem that fits or select **I'd like help from a person** for help on Discord.
 
 **[Join the MechAssault Community Discord](https://discord.gg/tEsCbNUvwp)** and send **Asbestos** (the server owner) a private message. Feature requests, bug reports and setup questions are welcome.
 
