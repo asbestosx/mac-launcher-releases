@@ -4,7 +4,7 @@ Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your com
 
 | Platform | Download | Player guide |
 | --- | --- | --- |
-| **Windows x64** | **[Download for Windows x64](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **Windows x64** | **[Download for Windows · 0.4.7 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
 ## macOS beta
@@ -22,23 +22,45 @@ If **About This Mac** shows an Apple M-series chip, start with the **[Mac player
 
 ## Windows x64
 
-**[Download for Windows x64](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [Install](#install-the-launcher) · [Already playing?](#already-using-xemu) · [Play online](#play-online-with-xlink-kai) · [Help and feedback](#help-and-feature-requests)
+**[Download 0.4.7 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip)** · [What’s new](https://github.com/asbestosx/mac-launcher-releases/releases/latest) · [Help and feedback](#help-and-feature-requests)
 
-Play **MechAssault** and **MechAssault 2: Lone Wolf** on Windows with xemu. Launch either game in Solo or join friends on XLink Kai.
-
-Under **Assets**, download the file ending in **-Windows.zip**. Extract the entire ZIP and open **MACLauncher.exe**.
+- **First time?** [Check which files you need](#before-you-start), [install the launcher](#install-the-launcher) and [try a game in Solo](#play-your-first-game). You can add [online play](#play-online-with-xlink-kai) later.
+- **Already use xemu?** [Find your existing setup](#already-using-xemu) to keep your games, settings and saves in place.
+- **Already use MAC Launcher?** Close xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
 
 ## Screenshots
 
-**Games** shows both games, installed mods and your launch mode. Green means XLink Kai. Violet means Solo.
+Here’s MAC Launcher 0.4.7 on Windows. Select any picture to enlarge it. Player names, folders and activity are examples.
 
-[![MA1 and MA2 are ready to play with XLink Kai selected. Switch to Solo in the upper right.](screenshots/games.png)](screenshots/games.png)
+On **Games**, choose **Solo** (violet) or **XLink Kai** (green) in the upper right. The checkmark shows which mode you picked. The **XLink Kai** tile at the bottom shows whether you’re signed in.
 
-Select a screenshot to enlarge it. These examples use sample player names and activity in version 0.3.23.
+[![Both games are ready with XLink Kai selected. Each game has a Play with Kai button and a Check my setup link.](screenshots/games.png)](screenshots/games.png)
+
+### Getting started
+
+| Choose one game or both | Keep your existing setup |
+| --- | --- |
+| [![Choose a game to start, with buttons to set up folders and find an existing setup.](screenshots/welcome.png)](screenshots/welcome.png) | [![Review the suggested xemu, game and Kai files before saving your choices.](screenshots/existing-setup.png)](screenshots/existing-setup.png) |
+
+| Test the game offline | Check your controller |
+| --- | --- |
+| [![Test launch lets you try the game menu and finish in Solo.](screenshots/test-launch.png)](screenshots/test-launch.png) | [![The controller test shows buttons lighting up, trigger levels and both sticks moving.](screenshots/controller.png)](screenshots/controller.png) |
+
+### Playing online
+
+| Install Npcap and Kai | Check your Kai browser tab |
+| --- | --- |
+| [![The Play online step lists both downloads and the Kai account link.](screenshots/online-setup.png)](screenshots/online-setup.png) | [![The launcher asks you to look for your player name in Kai and choose Check my setup.](screenshots/check-kai.png)](screenshots/check-kai.png) |
+
+| Confirm your sign-in | Find your first match |
+| --- | --- |
+| [![Choose Yes, I'm signed in only if you see your player name and arena list.](screenshots/confirm-kai.png)](screenshots/confirm-kai.png) | [![Game Night check shows the room and the game menu to use after you confirm Kai.](screenshots/game-night-check.png)](screenshots/game-night-check.png) |
+
+### Around the launcher
 
 | Mech Wheel | Community |
 | --- | --- |
-| [![A sample spin lands on Prometheus and shows its class, loadout and equipment.](screenshots/mech-wheel.png)](screenshots/mech-wheel.png) | [![Sample Game Night broadcast and Discord voice rooms, with a shortcut to join each room.](screenshots/community.png)](screenshots/community.png) |
+| [![A sample spin lands on Prometheus and shows its class, loadout and equipment.](screenshots/mech-wheel.png)](screenshots/mech-wheel.png) | [![Sample Game Night broadcast and Discord voice rooms with shortcuts to join.](screenshots/community.png)](screenshots/community.png) |
 
 | Field Manual · Mad Cat | Team Spawns · Snowbound |
 | --- | --- |
@@ -65,7 +87,9 @@ The interactive maps use [Microsoft Edge WebView2](https://developer.microsoft.c
 
 ## Before you start
 
-Use a Windows x64 PC with .NET Framework 4.8. Connect your controller before starting xemu. A new setup needs the following files from your own Xbox and games. The launcher ZIP contains no games, Xbox firmware or saves.
+**xemu** runs original Xbox games on your PC. **XLink Kai** lets you play with other people online through the game’s **System Link** menu. Start with Solo to make sure your game and controller work.
+
+You’ll need a Windows x64 PC with .NET Framework 4.8. Connect your controller by USB or Bluetooth before opening xemu. For a new setup, bring the files below from your own Xbox and games. The launcher ZIP contains no games, Xbox firmware or saves.
 
 | What you need | Where it goes in a new setup |
 | --- | --- |
@@ -79,43 +103,46 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 ## Install the launcher
 
-1. Download the **Windows ZIP** from [Releases](https://github.com/asbestosx/mac-launcher-releases/releases/latest). Close any older launcher, including its tray icon.
+1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.4.7/MACLauncher-0.4.7-Windows.zip). Close any older copy, including its icon by the clock.
 2. Right-click the ZIP and select **Extract All**. Use a writable local folder outside OneDrive, such as `C:\Games\MACLauncher`. Keep all extracted files together.
 3. Open the extracted folder and double-click **MACLauncher.exe**. Keep Windows protections on. This build has no Windows publisher signature. The launcher verifies its own signed update notices and ZIP checksums.
 4. Once it opens, **Setup → Create shortcut** adds a desktop shortcut. Leave the launcher folder where it is.
 
 ### Already using xemu?
 
-You can keep your existing installation and Xbox drive. If you’re updating an older launcher, choose **Setup → Updates → Check now** and install 0.3.23 or later.
+You can keep your current installation and Xbox drive. [See how to review the files the launcher found](screenshots/existing-setup.png).
 
-1. **Find your files.** On a fresh setup, open **MACLauncher.exe** and let it search. If you've already used MAC Launcher, choose **Setup → Game images → Find existing setup**.
+1. **Find your files.** On a fresh setup, open **MACLauncher.exe** and let it search. If you've already used MAC Launcher, choose **Setup → Game files → Find existing setup**.
 2. **Check the matches.** Review the paths for xemu, MA1, MA2 and XLink Kai. If you have multiple copies, select **Choose** beside an item to switch copies. Check the mod version for each game. One game is enough to start.
 3. **Save your choices.** Select **Use my existing setup**. If something essential is missing, select **Use matches and continue** and follow the remaining steps. **Set up manually** skips the suggestions. The search leaves your game files, xemu settings and saves in place.
 4. **Play.** Close any running xemu window first. On **Games**, choose **Solo** or **XLink Kai**. For online play, sign in through Kai and check the [online steps](#play-online-with-xlink-kai) if needed.
 
-**Missing a match?** The search checks running apps, desktop shortcuts, xemu's last disc and common local folders such as `Games`, `Emulators` and `Xbox` on other drives. It skips network locations and cloud-only files. For a custom installation, use **Setup → Locate xemu** or **Locate Kai**. Under **Game images**, choose each game directly or select **Set up folders → Choose existing**, review the matches and select **Use files**.
+**Missing a match?** The search checks running apps, desktop shortcuts, xemu's last disc and common local folders such as `Games`, `Emulators` and `Xbox` on other drives. It skips network locations and cloud-only files. For a custom installation, use **Setup → Locate xemu** or **Locate Kai**. Under **Game files**, choose each game directly or select **Set up folders → Choose existing**, review the matches and select **Use files**.
 
 ## Play your first game
 
-1. **Choose your games.** Pick MA1, MA2 or both. If the guide isn't open, choose **Setup → Guided setup** or **Resume setup**.
-2. **Set up folders.** Select **Set up folders → Create folders** and choose a local location. File Explorer opens the new **Xemu** folder. Put your extracted files in **BIOS** and **Games** as shown above.
-3. **Check the matches.** Select **Scan and verify**. Review the filenames and select **Use files**. If two images match, choose the one you want. Continue with the setup button for your selected game or games.
-4. **Set up xemu.** Choose **Install xemu** for a new installation. After it finishes, select **Recheck** if needed. Continue to **Add games** or **Review game**.
-5. **Pick a game image.** A base game is fine for Solo. For Game Night, check the host's version. If you need a mod, choose **Build** beside the game, give the copy a new filename and confirm. Keep the unmodified original.
-6. **Test launch.** Choose **Test launch**, then **Launch MA1** or **Launch MA2**. If a mod menu appears, choose **MechAssault Mod** or **MechAssault 2 Mod** and press **A**. Check that you can move through the main menu.
-7. **Close xemu** and select **Finish in solo mode**. On **Games**, both the checkmark and **Play Solo** confirm your selection. You can add the other game later.
+Open the [first setup screen](screenshots/welcome.png). If the guide is closed, open **Setup → Guided setup** or **Resume setup**. Press **F1** for help with the current step or **F6** to move to the next action.
+
+1. **Set up folders.** Select **Set up folders → Create folders** and choose a local folder. In the new **Xemu** folder, put both Xbox startup files in **BIOS** and your game file in **Games**. [Check the filenames](#before-you-start) if you’re unsure.
+2. **Check the files.** Return to the launcher, select **Scan and verify**, review the matches and select **Use files**. Already picked a game on the first screen? Use **Scan folder** on the next screen to find your files.
+3. **Set up xemu.** Choose **Install xemu** for a new installation. After it finishes, select **Recheck** if needed. Continue to **Add games**, **Review game** or **Review games**.
+4. **Check your game.** One game is enough. If asked, select **Choose game file**. If you see **Continue with MA1 only** or **Continue with MA2 only**, you can use it to skip the other game. The original game works for Solo. For Game Night, match the host’s version. If you need a mod, choose **Build** beside the game, give the copy a new filename and keep the original.
+5. **Check the controller.** Open [Test launch](screenshots/test-launch.png) and choose [Test buttons](screenshots/controller.png). Press and release **A**, squeeze and release both triggers, then move each stick and let it return to the center. When all five respond, select **Done**.
+6. **Try the game.** Select **Launch MA1** or **Launch MA2**. If a mod menu appears, choose **MechAssault Mod** or **MechAssault 2 Mod** and press **A**. Try moving through the main menu with the D-pad. If it doesn’t move, see [Quick fixes](#quick-fixes).
+7. **Close xemu** and select **Finish in solo mode**. On **Games**, look for the checkmark beside **Solo** and the **Play Solo** button. You can add the other game later.
 
 ## Play online with XLink Kai
 
 Solo works without Kai, Npcap or a Discord account. For online play, first confirm that the game reaches its menu in Solo.
 
-1. Choose **Set up online play** in the guide or select **XLink Kai** on **Games**.
-2. Install [Npcap](https://npcap.com/#download) with **WinPcap API-compatible Mode** checked. Install [XLink Kai for Windows](https://www.teamxlink.co.uk/download). Return to the launcher and choose **Recheck**. If needed, select **Locate Kai** and choose `kaiEngine.exe`.
-3. [Create an XTag](https://teamxlink.co.uk/u/register) if needed, verify your email and sign in through Kai. Leave it running. The green launcher color shows your chosen mode. The **XLink Kai** tile at the bottom shows sign-in status separately.
-4. Match the host's game and mod version. Choose **Launch with Kai** in the guide or **Play with Kai** on the game card. Check the path to Kai if prompted.
-5. In Kai, open **Game Arenas → Xbox → Third Person Shooter** and check the room below. In the game, open **Multiplayer → System Link** and select your profile. For MA2, choose **Join Game**. Select a host from the list.
+1. **Open [online setup](screenshots/online-setup.png).** Choose **Set up online play** in the guide or select **XLink Kai** on **Games**.
+2. **Install the two programs.** [Npcap](https://npcap.com/#download) helps Kai find your game. Check **WinPcap API-compatible Mode** during installation. Next, install [XLink Kai for Windows](https://www.teamxlink.co.uk/download). Return to the launcher and choose **Recheck**. If needed, select **Locate Kai** and choose `kaiEngine.exe`.
+3. **Sign in to Kai.** [Create a Kai account](https://teamxlink.co.uk/u/register) if you need one and verify your email. Your **XTag** is your Kai username. Open Kai from the Windows Start menu, sign in through its browser tab and leave it open.
+4. **Check your setup.** Choose **Check my setup** for your game. If the launcher says [Check Kai in your browser](screenshots/check-kai.png), look for your player name and the arena list in Kai. If you see both, select **Check Kai → [Yes, I'm signed in](screenshots/confirm-kai.png)**. That answer applies only to this check.
+5. **Launch the game.** Match the host’s game and mod version. Choose **Launch with Kai** in the guide or **Play with Kai** on the game card. In Kai, check the room under **Game Arenas → Xbox → Third Person Shooter** using the table below.
+6. **Join a match.** In the game, open **Multiplayer → System Link** and select your profile. For MA2, choose **Join Game**. Select a host from the list. [Game Night check](screenshots/game-night-check.png) shows these steps for your game.
 
-| Game | Game Night build in 0.3.23 | Kai arena |
+| Game | Game Night build | Kai arena |
 | --- | --- | --- |
 | MechAssault | Rebalance 1.3.1 | MechAssault → Rebalance Mod |
 | MechAssault 2: Lone Wolf | Base Mod 0.2 | MechAssault 2 - Lone Wolf |
@@ -134,8 +161,12 @@ Solo works without Kai, Npcap or a Discord account. For online play, first confi
 | If you see this | Try this first |
 | --- | --- |
 | The launcher won't open or a DLL is missing | Extract the entire Windows ZIP again to a new local folder. Open `Troubleshooting.txt` and search with **Ctrl+F**. |
-| A game isn't detected | Extract the image, check that it's a full Xbox XISO, then use **Setup → Game images** to choose it directly. |
-| The controller doesn't respond | In xemu, open **Machine → Input → Port 1** and select the controller. Test **A** at the main menu. |
+| A game isn't detected | Extract the image, check that it's a full Xbox XISO, then use **Setup → Game files** to choose it directly. |
+| The launcher can’t read your saved choices | Select **Find existing setup** and review the matches. Your games and saves stay in place. |
+| The controller doesn’t show up | For Bluetooth, check that Windows says **Connected**. Try a USB data cable if needed. Open **Controller** at the bottom of the launcher and [test the buttons](screenshots/controller.png). |
+| Buttons work in the launcher but the game asks you to reconnect | In xemu, open **Machine → Input → Port 1**, select your controller and press **Start** in the game. |
+| xemu freezes at startup or keeps asking you to reconnect | Close xemu. In the launcher, select **Controller → [Controller fix](screenshots/controller-fix.png) → Turn on controller fix**. Launch again. To switch back, choose **Controller → Undo controller fix**. |
+| You’re signed in through Firefox or another browser but the launcher says **Check Kai** | Leave the Kai tab open. Choose **Check my setup → Check Kai**. If you see your name and the arena list in Kai, [confirm your sign-in](screenshots/confirm-kai.png). |
 | The games list is empty | Confirm a host is online, check the arena and build, then keep System Link open. Check **Kai → Metrics → Found Consoles** for **Configured OK**. See the [xemu and Kai guide](https://www.teamxlink.co.uk/wiki/Xemu_XLink_Kai_Setup). |
 | An update can't replace linked files | Close the launcher. Extract a fresh copy outside synced folders and create a new shortcut. Leave your game and save folders in place. |
 
@@ -145,6 +176,6 @@ Solo works without Kai, Npcap or a Discord account. For online play, first confi
 
 - **Idea** · Tell Asbestos what you'd like to do, where you'd expect to find it and how it would help.
 - **Bug or setup question** · Include your launcher version, MA1 or MA2, Solo or Kai, the last button you clicked and what happened. If the launcher won't open, a short description is enough.
-- **Optional report** · Choose **Feedback** or press **Ctrl+Shift+F**. Review **Preview report**, remove any personal details, then **Copy report** or **Save PNG**. Paste or attach it in your Discord message. Nothing is sent automatically.
+- **Optional report** · Open [Feedback](screenshots/feedback.png) or press **Ctrl+Shift+F**. Screenshots and recent launcher errors are off by default. Choose what to include, then select **Preview report** and check for private details. Use **Copy report** for text or **Save PNG** for a screenshot you chose to include. You decide what to share in Discord. Nothing is sent automatically.
 
 Please keep passwords, private links, game images, firmware and save files out of reports.
