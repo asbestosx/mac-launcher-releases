@@ -1,5 +1,27 @@
 # ![MechAssault Community Launcher](screenshots/banner.png)
 
+Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your computer to get started.
+
+| Platform | Download | Player guide |
+| --- | --- | --- |
+| **Windows x64** | **[Download for Windows x64](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
+
+## macOS beta
+
+If **About This Mac** shows an Apple M-series chip, start with the **[Mac player guide](macOS.md)**. It covers the first-launch security prompt, controller setup, Solo and XLink Kai. This experimental build is for Apple silicon only.
+
+<details>
+<summary>Preview the Mac launcher</summary>
+
+[![Mac game cards for MechAssault and Lone Wolf with Play with Kai selected.](screenshots/macos/games.jpg)](macOS.md#screenshots)
+
+[See all 14 Mac screenshots](macOS.md#screenshots)
+
+</details>
+
+## Windows x64
+
 **[Download for Windows x64](https://github.com/asbestosx/mac-launcher-releases/releases/latest)** · [Install](#install-the-launcher) · [Already playing?](#already-using-xemu) · [Play online](#play-online-with-xlink-kai) · [Help and feedback](#help-and-feature-requests)
 
 Play **MechAssault** and **MechAssault 2: Lone Wolf** on Windows with xemu. Launch either game in Solo or join friends on XLink Kai.
