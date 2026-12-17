@@ -4,7 +4,7 @@ Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your com
 
 | Platform | Download | Player guide |
 | --- | --- | --- |
-| **Windows x64** | **[Download for Windows · 0.5.0 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **Windows x64** | **[Download for Windows · 0.6.0 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.6.0/MACLauncher-0.6.0-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
 ## macOS beta
@@ -22,22 +22,31 @@ If **About This Mac** shows an Apple M-series chip, start with the **[Mac player
 
 ## Windows x64
 
-**[Download 0.5.0 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip)** · [What’s new](https://github.com/asbestosx/mac-launcher-releases/releases/latest) · [Help and feedback](#help-and-feature-requests)
+**[Download 0.6.0 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.6.0/MACLauncher-0.6.0-Windows.zip)** · [What’s new](https://github.com/asbestosx/mac-launcher-releases/releases/latest) · [Help and feedback](#help-and-feature-requests)
 
 - **First time?** [Check which files you need](#before-you-start), [install the launcher](#install-the-launcher) and [try a game in Solo](#play-your-first-game). You can add [online play](#play-online-with-xlink-kai) later.
 - **Already use xemu?** [Find your existing setup](#already-using-xemu) to keep your games, settings and saves in place.
 - **Already use MAC Launcher?** Close xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
 - **Got a code from Discord?** Open **Mech Wheel**. [See where to paste your code](#connect-discord-for-mech-wheel).
 
+## Community Lobby in 0.6.0
+
+Open **Lobby** or press **Ctrl+L** on Windows. If you’ve already linked Mech Wheel, choose **Join lobby**. Otherwise, [link your PC with /launcher](#connect-discord-for-mech-wheel) and open Lobby again.
+
+- **One shared conversation** · [#community-lobby](https://discord.com/channels/1563385310417657966/1582912483398516736) on Discord and the launcher share recent messages. Everyone with channel access can see what you send. MechAssault Command posts launcher messages under your Discord display name and includes your Discord user ID. Keep private details and link codes out of chat.
+- **Find a game** · Choose **Looking to play** or draft an **MA1** or **MA2** invite. Press **Send** to post it. A recent invite offers a Play button for 30 minutes. After the game opens, choose the host in System Link.
+- **Stay connected** · Closing the panel keeps you in the lobby. Use **Leave lobby** to end your session. Joining shows your Discord name to other lobby members. Sounds start muted. Lobby never reads or sends XLink Kai chat.
+- **Counts** · The launcher count uses a new random session ID each time the app opens. It starts on. To opt out, clear **Include this launcher in the anonymous count** on the Lobby welcome screen. The lobby count shows only people who joined. Neither count measures how many players are in a match.
+
 ## Screenshots
 
-Here’s MAC Launcher 0.5.0 on Windows. Select any picture to enlarge it. Player names, folders and activity are examples.
+These Windows examples show the 0.5.0 layout. Version 0.6.0 adds Lobby to the footer. Select any picture to enlarge it. Player names, folders and activity are examples.
 
 On **Games**, choose **Solo** (violet) or **XLink Kai** (green) in the upper right. The checkmark shows which mode you picked. The **XLink Kai** tile at the bottom shows whether you’re signed in.
 
 [![Both games are ready with XLink Kai selected. Each game has a Play with Kai button and a Check my setup link.](screenshots/games.png)](screenshots/games.png)
 
-### New in 0.5.0
+### Added in 0.5.0
 
 | [Connect Discord for Mech Wheel](#connect-discord-for-mech-wheel) | [Join Game Night](#game-night) |
 | --- | --- |
@@ -115,7 +124,7 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 ## Install the launcher
 
-1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.5.0/MACLauncher-0.5.0-Windows.zip). Close any older copy, including its icon by the clock.
+1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.6.0/MACLauncher-0.6.0-Windows.zip). Close any older copy, including its icon by the clock.
 2. Right-click the ZIP and select **Extract All**. Use a writable local folder outside OneDrive, such as `C:\Games\MACLauncher`. Keep all extracted files together.
 3. Open the extracted folder and double-click **MACLauncher.exe**. Keep Windows protections on. This build has no Windows publisher signature. The launcher verifies its own signed update notices and ZIP checksums.
 4. Once it opens, **Setup → Create shortcut** adds a desktop shortcut. Leave the launcher folder where it is.
