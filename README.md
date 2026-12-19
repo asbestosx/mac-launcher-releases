@@ -7,6 +7,22 @@ Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your com
 | **Windows x64** | **[Download for Windows · 0.6.0 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.6.0/MACLauncher-0.6.0-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
+## Watch MAC Launcher in action
+
+<p align="center">
+  <a href="https://www.youtube.com/shorts/H-o8yUbBNdY"><img src="screenshots/launcher-short.jpg" width="23.4%" alt="Watch the 30-second MAC Launcher trailer on YouTube. Nat gives us 30 seconds to land an Alpha Strike."></a>
+  &nbsp;
+  <a href="https://youtu.be/UqDctdfDyQ8"><img src="screenshots/launcher-walkthrough.jpg" width="74%" alt="Watch the 3:15 Windows walkthrough on YouTube. Set up xemu, troubleshoot XLink Kai and join Game Night."></a>
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/shorts/H-o8yUbBNdY"><strong>▶ Trailer (0:30)</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://youtu.be/UqDctdfDyQ8"><strong>▶ Windows walkthrough (3:15)</strong></a>
+</p>
+
+These videos preview **MAC Launcher 0.6.1 for Windows**. In 0.6.0, you can still open Lobby with **Ctrl+L**, but the new XLink Kai player counts and on-screen chat shortcut aren’t available yet.
+
 ## macOS beta
 
 If **About This Mac** shows an Apple M-series chip, start with the **[Mac player guide](macOS.md)**. It covers the first-launch security prompt, controller setup, Solo and XLink Kai. This experimental build is for Apple silicon only.
