@@ -7,6 +7,8 @@ Play **MechAssault** and **MechAssault 2: Lone Wolf** with xemu. Choose your com
 | **Windows x64** | **[Download for Windows · 0.6.0 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v0.6.0/MACLauncher-0.6.0-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
+**[MechAssaultCommunity.com](https://mechassaultcommunity.com/)** · [Game Night schedule](https://mechassaultcommunity.com/#nights) · [Your first Game Night](https://mechassaultcommunity.com/#first-night)
+
 ## Watch MAC Launcher in action
 
 <p align="center">

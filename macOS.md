@@ -8,6 +8,8 @@
 
 Play **MechAssault** and **MechAssault 2: Lone Wolf** on your Mac. Pick violet **Solo** for a quick controller test or green **XLink Kai** to join friends. One game is enough to start. Solo works without Kai or a Discord account.
 
+**[MechAssaultCommunity.com](https://mechassaultcommunity.com/)** · [Game Night schedule](https://mechassaultcommunity.com/#nights) · [Your first Game Night](https://mechassaultcommunity.com/#first-night)
+
 ## Install the launcher
 
 1. Open ** → About This Mac**. Look for an Apple M-series chip and macOS 14 or newer. Intel Macs can’t run this build.
