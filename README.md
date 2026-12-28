@@ -21,7 +21,9 @@ The opening shows footage from Game Night. The native PC footage shows bot match
 
 Choose **Set up for PC** on MechAssault 2: Lone Wolf.
 
-**Build 360** · Choose your original US Lone Wolf disc image. MAC downloads about 4.8 GB, adds the mod to a separate copy and installs updates. If the connection drops, MAC retries. After a restart, select the same file to resume.
+**Build 360** · Choose your original US Lone Wolf disc image. MAC downloads about 4.8 GB, adds the mod to a separate copy and installs updates.
+
+**Download paused?** Leave MAC open if the percentage stops moving. It retries automatically and may take a few minutes to reconnect. After a restart, select the same file to resume.
 
 - **New player?** Extract the entire Windows ZIP. Open **MACLauncher.exe** and select **Set up for PC**. Choose how to handle future updates, then select **Choose original MA2 game & install** and pick your original US disc image. See [the highlighted ISO in MechAssault Reborn](https://discord.com/channels/275315143003602946/1269475476242698354/1269476597367570432). Skip the separate DLC and xemu steps for native Windows.
 - **Already installed?** Choose **Find my game** and select your **MA2 PC** folder. Use **Updates** to check your files and get the latest build.
