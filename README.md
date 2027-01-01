@@ -4,7 +4,7 @@ Play **MechAssault 2: Lone Wolf** natively on Windows or keep using xemu for eit
 
 | Platform | Download | Player guide |
 | --- | --- | --- |
-| **Windows x64** | **[Download for Windows · 1.1.1 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.1/MACLauncher-1.1.1-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **Windows x64** | **[Download for Windows · 1.1.3 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
 **[MechAssaultCommunity.com](https://mechassaultcommunity.com/)** · [Game Night schedule](https://mechassaultcommunity.com/#nights) · [Your first Game Night](https://mechassaultcommunity.com/#first-night)
@@ -45,12 +45,13 @@ If **About This Mac** shows an Apple M-series chip, start with the **[Mac player
 
 ## Windows x64
 
-**[Download 1.1.1 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.1/MACLauncher-1.1.1-Windows.zip)** · [Release notes](https://github.com/asbestosx/mac-launcher-releases/releases/tag/v1.1.1) · [Help and feedback](#help-and-feature-requests)
+**[Download 1.1.3 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip)** · [Release notes](https://github.com/asbestosx/mac-launcher-releases/releases/tag/v1.1.3) · [Help and feedback](#help-and-feature-requests)
 
 - **Playing MA2 natively?** [Set up for PC](#native-ma2-on-windows).
 - **First time using xemu?** [Check which files you need](#before-you-start), [install the launcher](#install-the-launcher) and [try a game in Solo](#play-your-first-game). You can add [online play](#play-online-with-xlink-kai) later.
 - **Already use xemu?** [Find your existing setup](#already-using-xemu) to keep your games, settings and saves in place.
-- **Already use MAC Launcher?** Close xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
+- **Already use MAC Launcher?** Close MA2 and xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
+- **Multiplayer diagnostics.** With MA2 closed, choose **Play on PC** on the MA2 card. Switch **Share multiplayer diagnostics** on or off. Your choice saves immediately. Select **What’s shared?** for details.
 - **Got a code from Discord?** Open **Mech Wheel**. [See where to paste your code](#connect-discord-for-mech-wheel).
 
 ## Community Lobby
@@ -194,7 +195,7 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 For **MA2 Native**, use [PC setup](#native-ma2-on-windows). The xemu steps below are optional for Lone Wolf.
 
-1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.1/MACLauncher-1.1.1-Windows.zip). Close any older copy, including its icon by the clock.
+1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip). Close any older copy, including its icon by the clock.
 2. Right-click the ZIP and select **Extract All**. Use a writable local folder outside OneDrive, such as `C:\Games\MACLauncher`. Keep all extracted files together.
 3. Open the extracted folder and double-click **MACLauncher.exe**. Keep Windows protections on. This build has no Windows publisher signature. The launcher verifies its own signed update notices and ZIP checksums.
 4. Once it opens, **Setup → Create shortcut** adds a desktop shortcut. Leave the launcher folder where it is.
