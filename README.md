@@ -4,7 +4,7 @@ Play **MechAssault 2: Lone Wolf** natively on Windows or keep using xemu for eit
 
 | Platform | Download | Player guide |
 | --- | --- | --- |
-| **Windows x64** | **[Download for Windows · 1.1.3 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
+| **Windows x64** | **[Download for Windows · 1.1.10 (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.10/MACLauncher-1.1.10-Windows.zip)** | [Install](#install-the-launcher) · [Screenshots](#screenshots) · [Quick fixes](#quick-fixes) |
 | **macOS 14+ · Apple silicon** | **[Download for Mac · 0.1.6 Beta](https://github.com/asbestosx/mac-launcher-releases/releases/tag/macos-v0.1.6-beta)** | [Install](macOS.md#install-the-launcher) · [Screenshots](macOS.md#screenshots) · [Quick fixes](macOS.md#quick-fixes) |
 
 **[MechAssaultCommunity.com](https://mechassaultcommunity.com/)** · [Game Night schedule](https://mechassaultcommunity.com/#nights) · [Your first Game Night](https://mechassaultcommunity.com/#first-night)
@@ -30,6 +30,8 @@ Choose **Set up for PC** on MechAssault 2: Lone Wolf.
 - **Online play.** Choose **Multiplayer → System Link → Epic Online Services → Join Game**. Native PC play works without xemu or XLink Kai. MA2 Game Nights use Epic Online Services on Wednesdays at 7 PM and Fridays at 9 PM Eastern. Switch to XLink Kai only if the host announces a change.
 - **Game updates.** Update automatically when the launcher opens or have it ask first. Both Epic and Kai multiplayer require the latest verified PC build. You can play Campaign offline if you wait.
 
+**Asbestos · MechAssault Community founder & project lead** led native multiplayer, shaped launcher setup and organized Game Night testing. Thanks to the artists, guide writers, hosts and players. [Project, mod and tool credits](https://github.com/asbestosx/mac-launcher-releases/releases/tag/v1.1.10) are also on the launcher’s Credits tab.
+
 ## macOS beta
 
 If **About This Mac** shows an Apple M-series chip, start with the **[Mac player guide](macOS.md)**. It covers the first-launch security prompt, controller setup, Solo and XLink Kai. This experimental build is for Apple silicon only.
@@ -45,13 +47,13 @@ If **About This Mac** shows an Apple M-series chip, start with the **[Mac player
 
 ## Windows x64
 
-**[Download 1.1.3 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip)** · [Release notes](https://github.com/asbestosx/mac-launcher-releases/releases/tag/v1.1.3) · [Help and feedback](#help-and-feature-requests)
+**[Download 1.1.10 for Windows (ZIP)](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.10/MACLauncher-1.1.10-Windows.zip)** · [Release notes](https://github.com/asbestosx/mac-launcher-releases/releases/tag/v1.1.10) · [Help and feedback](#help-and-feature-requests)
 
 - **Playing MA2 natively?** [Set up for PC](#native-ma2-on-windows).
 - **First time using xemu?** [Check which files you need](#before-you-start), [install the launcher](#install-the-launcher) and [try a game in Solo](#play-your-first-game). You can add [online play](#play-online-with-xlink-kai) later.
 - **Already use xemu?** [Find your existing setup](#already-using-xemu) to keep your games, settings and saves in place.
-- **Already use MAC Launcher?** Close MA2 and xemu. In the launcher, select **Setup → Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
-- **Multiplayer diagnostics.** With MA2 closed, choose **Play on PC** on the MA2 card. Switch **Share multiplayer diagnostics** on or off. Your choice saves immediately. Select **What’s shared?** for details.
+- **Already use MAC Launcher?** Close MA2 and xemu. Open **Settings → Updates**. In the **MAC Launcher** row, choose **Updates → Check now**, then **Update & restart**. You don’t need a GitHub account.
+- **Multiplayer diagnostics.** Launcher 1.1.10 restores the switch for MA2 466. With the game closed, choose **Play on PC** on the MA2 card. Open **Play → Share multiplayer diagnostics**. Sharing is checked by default. MA2 asks on first launch if you haven’t chosen yet. You can turn it off before playing. Your saved choice carries over. Choose **What’s shared?** for details.
 - **Got a code from Discord?** Open **Mech Wheel**. [See where to paste your code](#connect-discord-for-mech-wheel).
 
 ## Community Lobby
@@ -195,7 +197,7 @@ See xemu's [required files](https://xemu.app/docs/required-files/) and [disc ima
 
 For **MA2 Native**, use [PC setup](#native-ma2-on-windows). The xemu steps below are optional for Lone Wolf.
 
-1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.3/MACLauncher-1.1.3-Windows.zip). Close any older copy, including its icon by the clock.
+1. [Download the Windows ZIP](https://github.com/asbestosx/mac-launcher-releases/releases/download/v1.1.10/MACLauncher-1.1.10-Windows.zip). Close any older copy, including its icon by the clock.
 2. Right-click the ZIP and select **Extract All**. Use a writable local folder outside OneDrive, such as `C:\Games\MACLauncher`. Keep all extracted files together.
 3. Open the extracted folder and double-click **MACLauncher.exe**. Keep Windows protections on. This build has no Windows publisher signature. The launcher verifies its own signed update notices and ZIP checksums.
 4. Once it opens, **Setup → Create shortcut** adds a desktop shortcut. Leave the launcher folder where it is.
@@ -278,7 +280,7 @@ You can play both games without linking Discord. To switch accounts, choose **Un
 
 - **Native PC game updates** can run automatically or ask first. The launcher and xemu mod controls below are separate.
 
-- **Launcher updates** are checked at startup by default. Choose **Update & restart** after closing xemu, or **Remind me later** to wait 24 hours. The gold **Update launcher** button stays on Games. Use **Setup → Updates → Check now** anytime. An existing folder override can be changed with **Use GitHub**. No GitHub account is needed.
+- **Launcher updates** are checked at startup by default. Choose **Update & restart** after closing xemu, or **Remind me later** to wait 24 hours. The gold **Update launcher** button stays on Games. For a manual check, open **Settings → Updates** and select **Updates → Check now** in the **MAC Launcher** row. An existing folder override can be changed with **Use GitHub**. No GitHub account is needed.
 - **Mod updates** have a separate toggle under **Games → Mod updates**. Select MA1 or MA2 to read release notes. A gold button on a game card identifies an available update. Check with your host before changing builds.
 - **To update a mod**, close xemu and choose **Update mod**. Select the unmodified game if asked, then a new filename. Allow room for the download, backup and new copy. The launcher verifies a copy of the selected mod in **MAC Backups** beside the new image. To return to it, choose **Mod updates → Use backup**.
 - **Save backups** are optional. In **Setup → Backups**, turn on **Back up after playing**. Start your game from the launcher and leave the launcher running until xemu closes and the backup finishes. It keeps the last three automatic copies of your Xbox drive on this PC. Allow space for four copies while the newest one is checked.
